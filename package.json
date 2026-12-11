@@ -11,7 +11,10 @@
     "og": "bun scripts/og-insights.mjs",
     "preview": "vite preview",
     "kit:sync": "for f in kit.css index.jsx about.jsx about.css; do curl -fsS https://raw.githubusercontent.com/kadoa-org/congress-trading-monitor/main/src/kit/$f -o src/kit/$f; done",
-    "test": "bun scripts/companyName.test.mjs && bun scripts/moreInsights.test.mjs && bun scripts/seo.test.mjs && bun scripts/validateTickerCoverage.mjs"
+    "test": "bun scripts/companyName.test.mjs && bun scripts/moreInsights.test.mjs && bun scripts/seo.test.mjs && bun scripts/validateTickerCoverage.mjs",
+    "agents": "node agents/run.mjs",
+    "agents:watch": "node agents/run.mjs --watch 30",
+    "agents:test": "node --test agents/test/*.test.mjs"
   },
   "dependencies": {
     "govuk-frontend": "^6.3.0",

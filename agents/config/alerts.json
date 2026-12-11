@@ -1,0 +1,9 @@
+{
+  "_comment": "What counts as alert-worthy. Delivery channels come from environment variables (see agents/README.md).",
+  "minTradeUsd": 1000000,
+  "minSignalScore": 6,
+  "maxAgeDays": 3,
+  "maxMessagesPerRun": 8,
+  "watchlist": ["Nancy Pelosi", "Donald J Trump", "Warren Buffett", "Michael Burry", "Bill Ackman", "Cathie Wood"],
+  "watchTickers": []
+}

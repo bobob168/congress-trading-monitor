@@ -1,0 +1,31 @@
+{
+  "_comment": "RSS/Atom sources. `query` entries use Google News RSS search; `url` entries are fetched as-is. `people` are tagged in headlines (match defaults to the name; fund managers from funds.json are added automatically).",
+  "maxAgeDays": 14,
+  "maxArticles": 250,
+  "feeds": [
+    { "name": "Congress stock trades", "query": "congress members stock trades disclosure when:7d" },
+    { "name": "STOCK Act", "query": "\"STOCK Act\" stock trades when:14d" },
+    { "name": "Senate trades", "query": "senator stock purchase disclosure when:7d" },
+    { "name": "Pelosi", "query": "Pelosi stock trade when:14d" },
+    { "name": "Trump trades", "query": "Trump stock trades disclosure when:14d" },
+    { "name": "Insider buying", "query": "insider buying Form 4 CEO buys shares when:7d" },
+    { "name": "Insider selling", "query": "insider selling CEO sells shares Form 4 when:7d" },
+    { "name": "13F filings", "query": "13F filing hedge fund new stake when:14d" },
+    { "name": "Berkshire", "query": "Berkshire Hathaway buys stake when:14d" },
+    { "name": "Burry & Ackman", "query": "Michael Burry OR Bill Ackman stake when:14d" },
+    { "name": "ARK Invest", "query": "Cathie Wood ARK buys sells when:7d" },
+    { "name": "Whale activity", "query": "billionaire investor buys stock stake when:7d" },
+    { "name": "SEC press releases", "url": "https://www.sec.gov/news/pressreleases.rss" }
+  ],
+  "people": [
+    { "name": "Nancy Pelosi", "match": ["Pelosi"] },
+    { "name": "Donald Trump", "match": ["Trump"] },
+    { "name": "Tommy Tuberville", "match": ["Tuberville"] },
+    { "name": "Marjorie Taylor Greene", "match": ["Marjorie Taylor Greene"] },
+    { "name": "Ro Khanna", "match": ["Ro Khanna", "Rohit Khanna"] },
+    { "name": "Josh Gottheimer", "match": ["Gottheimer"] },
+    { "name": "Dan Crenshaw", "match": ["Crenshaw"] },
+    { "name": "Elon Musk", "match": ["Musk"] },
+    { "name": "Jensen Huang", "match": ["Jensen Huang"] }
+  ]
+}
