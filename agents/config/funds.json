@@ -1,0 +1,21 @@
+{
+  "_comment": "Big money to follow via SEC 13F-HR. Add or remove entries freely: { cik, label, person? }. Names shown come from EDGAR; `person` is the famous face of the fund.",
+  "funds": [
+    { "cik": "1067983", "label": "Berkshire Hathaway", "person": "Warren Buffett" },
+    { "cik": "1649339", "label": "Scion Asset Management", "person": "Michael Burry" },
+    { "cik": "1336528", "label": "Pershing Square Capital", "person": "Bill Ackman" },
+    { "cik": "1697748", "label": "ARK Investment Management", "person": "Cathie Wood" },
+    { "cik": "1350694", "label": "Bridgewater Associates", "person": "Ray Dalio" },
+    { "cik": "1037389", "label": "Renaissance Technologies" },
+    { "cik": "1423053", "label": "Citadel Advisors", "person": "Ken Griffin" },
+    { "cik": "1029160", "label": "Soros Fund Management", "person": "George Soros" },
+    { "cik": "1167483", "label": "Tiger Global Management", "person": "Chase Coleman" },
+    { "cik": "1040273", "label": "Third Point", "person": "Dan Loeb" },
+    { "cik": "1656456", "label": "Appaloosa", "person": "David Tepper" },
+    { "cik": "1536411", "label": "Duquesne Family Office", "person": "Stanley Druckenmiller" },
+    { "cik": "1079114", "label": "Greenlight Capital", "person": "David Einhorn" },
+    { "cik": "1061768", "label": "Baupost Group", "person": "Seth Klarman" },
+    { "cik": "1603466", "label": "Point72 Asset Management", "person": "Steve Cohen" },
+    { "cik": "1179392", "label": "Two Sigma Investments" }
+  ]
+}

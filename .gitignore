@@ -3,3 +3,4 @@ dist/
 .vite/
 .idea/
 .DS_Store
+agents/.state/
